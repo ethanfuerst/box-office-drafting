@@ -12,9 +12,9 @@ from sqlmesh import ExecutionContext, model
     'raw.manual_adds',
     columns={
         'title': 'text',
-        'revenue': 'int',
-        'domestic_rev': 'int',
-        'foreign_rev': 'int',
+        'revenue': 'bigint',
+        'domestic_rev': 'bigint',
+        'foreign_rev': 'bigint',
         'release_date': 'date',
     },
     column_descriptions={

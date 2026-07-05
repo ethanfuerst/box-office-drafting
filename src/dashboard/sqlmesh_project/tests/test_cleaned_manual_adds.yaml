@@ -5,17 +5,17 @@ test_cleaned_manual_adds_casts_types:
     raw.manual_adds:
       rows:
         - title: "Limited Release Movie"
-          revenue: "5000000"
-          domestic_rev: "3000000"
-          foreign_rev: "2000000"
+          revenue: "2743577587"
+          domestic_rev: "1600000000"
+          foreign_rev: "1143577587"
           release_date: "2024-06-15"
   outputs:
     query:
       rows:
         - title: Limited Release Movie
-          revenue: 5000000
-          domestic_rev: 3000000
-          foreign_rev: 2000000
+          revenue: 2743577587
+          domestic_rev: 1600000000
+          foreign_rev: 1143577587
           first_seen_date: 2024-06-15
 
 
