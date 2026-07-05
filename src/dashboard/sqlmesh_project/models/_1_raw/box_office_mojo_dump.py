@@ -13,9 +13,9 @@ from utils.ssl_context import unverified_ssl_context
     kind='FULL',
     columns={
         'title': 'text',
-        'revenue': 'int',
-        'domestic_rev': 'int',
-        'foreign_rev': 'int',
+        'revenue': 'bigint',
+        'domestic_rev': 'bigint',
+        'foreign_rev': 'bigint',
         'loaded_date': 'date',
         'release_year': 'text',
         'published_timestamp_utc': 'timestamp',
